@@ -1,0 +1,16 @@
+{
+  "tenantDid": "did:t3n:f339c9ee18a31f0e3a69740839b8eb3c1ce9f992",
+  "orgDid": "did:t3n:02c8015ee647e62f36cd5840a023849d1e026bc7",
+  "agentDid": "did:t3n:b1052afa4737defb71f2c730f2ee9922943f0f65",
+  "contractName": "z:f339c9ee18a31f0e3a69740839b8eb3c1ce9f992:gstin-vault",
+  "contractId": 1331,
+  "check": {
+    "answers": {
+      "checksum_valid": true,
+      "is_primary_entity": true,
+      "pan_holder_type_in": true,
+      "state_in": true
+    }
+  },
+  "ranAt": "2026-12-20T14:51:29.510Z"
+}

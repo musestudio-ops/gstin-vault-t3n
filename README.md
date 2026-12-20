@@ -40,6 +40,21 @@ cd ../app && npm install && npx tsx run.ts
 - `app/` — TypeScript runner using `@terminal3/t3n-sdk` (auth, org/agent provisioning, registration, delegation grants, `invoke()` calls, activity log).
 - `contract/examples/` — sample record, rules, and validate inputs (public GSTN documentation examples only).
 
+
+## Live run (Dec 20, 2026, T3N testnet)
+
+The full flow ran live on testnet — see [LIVE-RUN.md](LIVE-RUN.md) for the
+measured evidence. Headlines:
+
+- Tenant `did:t3n:f339c9ee18a31f0e3a69740839b8eb3c1ce9f992`, org
+  `did:t3n:02c8015ee647e62f36cd5840a023849d1e026bc7`, agent
+  `did:t3n:b1052afa4737defb71f2c730f2ee9922943f0f65`
+- Contract `z:f339c9ee18a31f0e3a69740839b8eb3c1ce9f992:gstin-vault` (id 1331)
+- **95 successful agent-billed invokes** (76 `validate` + 19 `check`),
+  19 activity-log entries, agent `store` refused with 403 as designed
+- Tenant credits 19,979.92 -> 17,499.05 (registration + 550 agent funding)
+- Batch runners: `app/batch.ts`, `app/batch2.ts`; raw outputs in `app/*-output.json`
+
 ## Honesty notes
 
 - Testnet only. Sample GSTINs are public documentation examples, not real taxpayers.

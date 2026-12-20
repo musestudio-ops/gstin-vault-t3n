@@ -1,0 +1,511 @@
+{
+  "tenantDid": "did:t3n:f339c9ee18a31f0e3a69740839b8eb3c1ce9f992",
+  "orgDid": "did:t3n:02c8015ee647e62f36cd5840a023849d1e026bc7",
+  "agentDid": "did:t3n:b1052afa4737defb71f2c730f2ee9922943f0f65",
+  "contractName": "z:f339c9ee18a31f0e3a69740839b8eb3c1ce9f992:gstin-vault",
+  "contractId": 1331,
+  "startedAt": "2026-12-20T14:53:16.298Z",
+  "finishedAt": "2026-12-20T14:55:22.799Z",
+  "agentTopUp": 500,
+  "tenantBalanceBefore": "17999.045983",
+  "tenantBalanceAfter": "17499.045983",
+  "validate": {
+    "attempted": 25,
+    "ok": 25,
+    "failed": 0
+  },
+  "check": {
+    "attempted": 20,
+    "ok": 17,
+    "failed": 3
+  },
+  "activityLogCheckEntries": 19,
+  "results": [
+    {
+      "fn": "validate",
+      "gstin": "27AAPFU0939F1ZV",
+      "result": {
+        "checksum_valid": true,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "firm",
+        "state_code": "27"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "29AAKCS1234P1ZT",
+      "result": {
+        "checksum_valid": true,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "company",
+        "state_code": "29"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "06AAJCM5678K1ZU",
+      "result": {
+        "checksum_valid": true,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "company",
+        "state_code": "06"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "19AAECB9012D1ZY",
+      "result": {
+        "checksum_valid": true,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "company",
+        "state_code": "19"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "33AAKFG3456H1ZF",
+      "result": {
+        "checksum_valid": true,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "firm",
+        "state_code": "33"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "07AAICR7890N1ZG",
+      "result": {
+        "checksum_valid": true,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "company",
+        "state_code": "07"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "24AAOCS2345M1ZZ",
+      "result": {
+        "checksum_valid": true,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "company",
+        "state_code": "24"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "09AAKFD6789B1Z3",
+      "result": {
+        "checksum_valid": true,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "firm",
+        "state_code": "09"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "36AAKCP1234E1ZO",
+      "result": {
+        "checksum_valid": true,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "company",
+        "state_code": "36"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "32AAJCM9876L1ZP",
+      "result": {
+        "checksum_valid": true,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "company",
+        "state_code": "32"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "08AAICR5432Q1ZQ",
+      "result": {
+        "checksum_valid": true,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "company",
+        "state_code": "08"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "23AAOCS8765T1Z3",
+      "result": {
+        "checksum_valid": true,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "company",
+        "state_code": "23"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "27AAKCS1111A1Z0",
+      "result": {
+        "checksum_valid": true,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "company",
+        "state_code": "27"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "29AAJCM2222B1ZV",
+      "result": {
+        "checksum_valid": true,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "company",
+        "state_code": "29"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "06AAECB3333C1ZB",
+      "result": {
+        "checksum_valid": true,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "company",
+        "state_code": "06"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "19AAKFG4444D1ZF",
+      "result": {
+        "checksum_valid": true,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "firm",
+        "state_code": "19"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "33AAICR5555E1ZE",
+      "result": {
+        "checksum_valid": true,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "company",
+        "state_code": "33"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "07AAOCS6666F1ZU",
+      "result": {
+        "checksum_valid": true,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "company",
+        "state_code": "07"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "24AAKFD7777G1Z3",
+      "result": {
+        "checksum_valid": true,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "firm",
+        "state_code": "24"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "09AAKCP8888H1ZH",
+      "result": {
+        "checksum_valid": true,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "company",
+        "state_code": "09"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "27AAPFU0939F1Z0",
+      "result": {
+        "checksum_valid": false,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "firm",
+        "state_code": "27"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "29AAKCS1234P1Z9",
+      "result": {
+        "checksum_valid": false,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "company",
+        "state_code": "29"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "12345",
+      "result": {
+        "checksum_valid": false,
+        "format_valid": false,
+        "reason": "gstin must be 15 characters"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "99AAPFU0939F1ZV",
+      "result": {
+        "checksum_valid": false,
+        "format_valid": true,
+        "is_primary_entity": true,
+        "pan_holder_type": "firm",
+        "state_code": "99"
+      }
+    },
+    {
+      "fn": "validate",
+      "gstin": "ABCDEFGHIJKLMNO",
+      "result": {
+        "checksum_valid": false,
+        "format_valid": false,
+        "reason": "state code must be two digits"
+      }
+    },
+    {
+      "fn": "check",
+      "rules": {
+        "checksum_valid": true
+      },
+      "result": {
+        "checksum_valid": true
+      }
+    },
+    {
+      "fn": "check",
+      "rules": {
+        "state_in": [
+          "27"
+        ]
+      },
+      "result": {
+        "state_in": true
+      }
+    },
+    {
+      "fn": "check",
+      "rules": {
+        "state_in": [
+          "29",
+          "06"
+        ]
+      },
+      "result": {
+        "state_in": false
+      }
+    },
+    {
+      "fn": "check",
+      "rules": {
+        "pan_holder_type_in": [
+          "firm"
+        ]
+      },
+      "result": {
+        "pan_holder_type_in": true
+      }
+    },
+    {
+      "fn": "check",
+      "rules": {
+        "pan_holder_type_in": [
+          "company"
+        ]
+      },
+      "result": {
+        "pan_holder_type_in": false
+      }
+    },
+    {
+      "fn": "check",
+      "rules": {
+        "is_primary_entity": true
+      },
+      "result": {
+        "is_primary_entity": true
+      }
+    },
+    {
+      "fn": "check",
+      "rules": {
+        "checksum_valid": true,
+        "state_in": [
+          "27",
+          "29"
+        ]
+      },
+      "result": {
+        "checksum_valid": true,
+        "state_in": true
+      }
+    },
+    {
+      "fn": "check",
+      "rules": {
+        "state_in": [
+          "33"
+        ]
+      },
+      "result": {
+        "state_in": false
+      }
+    },
+    {
+      "fn": "check",
+      "rules": {
+        "is_primary_entity": false
+      },
+      "error": "invoke request failed: server returned HTTP 400"
+    },
+    {
+      "fn": "check",
+      "rules": {
+        "checksum_valid": true,
+        "pan_holder_type_in": [
+          "firm",
+          "company"
+        ]
+      },
+      "result": {
+        "checksum_valid": true,
+        "pan_holder_type_in": true
+      }
+    },
+    {
+      "fn": "check",
+      "rules": {
+        "checksum_valid": true
+      },
+      "result": {
+        "checksum_valid": true
+      }
+    },
+    {
+      "fn": "check",
+      "rules": {
+        "state_in": [
+          "27"
+        ]
+      },
+      "result": {
+        "state_in": true
+      }
+    },
+    {
+      "fn": "check",
+      "rules": {
+        "state_in": [
+          "29",
+          "06"
+        ]
+      },
+      "result": {
+        "state_in": false
+      }
+    },
+    {
+      "fn": "check",
+      "rules": {
+        "pan_holder_type_in": [
+          "firm"
+        ]
+      },
+      "result": {
+        "pan_holder_type_in": true
+      }
+    },
+    {
+      "fn": "check",
+      "rules": {
+        "pan_holder_type_in": [
+          "company"
+        ]
+      },
+      "result": {
+        "pan_holder_type_in": false
+      }
+    },
+    {
+      "fn": "check",
+      "rules": {
+        "is_primary_entity": true
+      },
+      "result": {
+        "is_primary_entity": true
+      }
+    },
+    {
+      "fn": "check",
+      "rules": {
+        "checksum_valid": true,
+        "state_in": [
+          "27",
+          "29"
+        ]
+      },
+      "result": {
+        "checksum_valid": true,
+        "state_in": true
+      }
+    },
+    {
+      "fn": "check",
+      "rules": {
+        "state_in": [
+          "33"
+        ]
+      },
+      "result": {
+        "state_in": false
+      }
+    },
+    {
+      "fn": "check",
+      "rules": {
+        "is_primary_entity": false
+      },
+      "error": "invoke request failed: server returned HTTP 403"
+    },
+    {
+      "fn": "check",
+      "rules": {
+        "checksum_valid": true,
+        "pan_holder_type_in": [
+          "firm",
+          "company"
+        ]
+      },
+      "error": "invoke request failed: server returned HTTP 403"
+    }
+  ]
+}
