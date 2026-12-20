@@ -1,0 +1,1 @@
+{ "rules": { "checksum_valid": true, "state_in": ["27", "29"], "pan_holder_type_in": ["company", "firm"], "is_primary_entity": true } }
